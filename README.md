@@ -20,13 +20,12 @@ Le projet s'appuie uniquement sur les notions fondamentales du langage C : struc
 | :--- | :--- |
 | `main.c` | Boucle principale, menu interactif, recherche par ID, liberation memoire |
 | `structures.h` / `structures.c` | Definition et primitives de `Patient`, `Liste`, `File`, `Pile` et `Arbre` |
-| `affichage.h` / `affichage.c` | Couleurs ANSI, cadres alignes, menu principal, formatage de l'heure, nettoyage du buffer |
+| `affichage.h` / `affichage.c` | Couleurs ANSI, cadres alignes, menu principal, formatage de l'heure, nettoyage du salle |
 | `admission.h` / `admission.c` | Generation d'ID unique (`001` a `999`) et saisie securisee d'un patient |
 | `gestion_files.h` / `gestion_files.c` | Gestion des 3 files par gravite, alerte de saturation, escalade automatique, affichage |
 | `consultation.h` / `consultation.c` | Gestion des 3 salles de consultation : prise en charge depuis la salle 1 et fin de soin |
 | `statistiques.h` / `statistiques.c` | Tableau de bord en temps reel et statistiques detaillees du service |
 | `fichier.h` / `fichier.c` | Chargement et sauvegarde de `patients.txt` et archivage dans `historique.txt` |
-| `Makefile` | Compilation et nettoyage du projet |
 | `patients.txt` | Fichier de donnees initiales des patients |
 | `historique.txt` | Archive permanente des patients sortis apres consultation |
 
@@ -68,17 +67,10 @@ id;nom;age;gravite;motif;ta;ts;tat
 
 ## 6. Compilation et execution
 
-Avec le `Makefile` :
+compilation manuelle avec `gcc` :
 
 ```bash
-make
-./urgences
-```
-
-Sans `Makefile` (compilation manuelle avec `gcc`) :
-
-```bash
-gcc -Wall -Wextra -std=c11 main.c structures.c affichage.c admission.c gestion_files.c consultation.c statistiques.c fichier.c -o urgences
+gcc main.c structures.c affichage.c admission.c gestion_files.c consultation.c statistiques.c fichier.c -o urgences
 ./urgences
 ```
 

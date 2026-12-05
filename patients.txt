@@ -1,0 +1,22 @@
+520;Sana Essid;24;3;Entorse cheville gauche;0;0;0
+524;Fethi Abid;37;3;Plaie superficielle doigt;0;0;0
+529;Amira Hachicha;21;3;Fievre legere et toux seche;0;0;0
+533;Lotfi Belhadj;45;3;Douleur lombaire moderee;0;0;0
+538;Wided Mejri;29;3;Urticaire allergique legere;0;0;0
+542;Nabil Kefi;34;3;Contusion genou droit;0;0;0
+547;Sirine Jouini;48;3;Migraine habituelle sans aura;0;0;0
+551;Kais Rezgui;31;3;Otite externe aigue;0;0;0
+556;Donia Ben Hassine;26;3;Brulure superficielle main;0;0;0
+560;Hatem Ben Rejeb;40;3;Gastro-enterite aigue simple;0;0;0
+565;Ines Driss;43;2;Douleur abdominale aigue;0;0;0
+569;Walid Boukhris;56;3;Crise hypertensive moderee;0;550;0
+574;Salma Jemaa;30;2;Colique nephretique gauche;0;0;0
+578;Tarek Ben Abdallah;62;2;Vertiges intenses avec nausees;0;0;0
+583;Molka Jlassi;35;2;Suspicion appendicite aigue;0;0;0
+587;Riadh Gharbi;50;2;Crise asthme moderee;0;0;0
+592;Nadia Ben Slimane;28;2;Infection urinaire febrile;0;0;0
+596;Kamel Masmoudi;69;1;Infarctus du myocarde aigu;0;0;0
+601;Sabrine Toumi;54;1;Detresse respiratoire severe;0;0;0
+605;Anis Ayari;76;1;Accident vasculaire cerebral suspecte;0;0;0
+610;Leila Chaouch;64;1;Oedeme aigu du poumon;0;0;0
+285;Moez Ben Salah;42;3;Douleur abdominale aigue;0;0;0

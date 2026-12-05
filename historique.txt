@@ -1,0 +1,22 @@
+214;Sonia Trabelsi;32;1;Detresse respiratoire;1796415783;1796426354;10554
+216;Amina Karray;29;1;Crise asthme aigue;1796416045;1796425045;9000
+217;Hichem Masmoudi;68;1;Suspicion infarctus myocarde;1796416210;1796430610;14400
+218;Rim Ben Youssef;37;3;Traumatisme cranien leger;1796416400;1796419100;2700
+219;Sami Sellami;54;2;Hypertension arterielle severe;1796416530;1796423730;7200
+220;Leila Ayari;22;3;Fievre elevee et courbatures;1796416710;1796418510;1800
+221;Bilel Jlassi;61;1;Oedeme aigu du poumon;1796416890;1796429490;12600
+222;Mariem Chaouch;41;2;Crise de colique nephretique;1796417050;1796422450;5400
+223;Anis Bouzid;35;3;Plaie profonde main droite;1796417200;1796420800;3600
+224;Nadia Toumi;74;1;Perte de connaissance prolongee;1796417380;1796428180;10800
+225;Oussama Ferjani;27;3;Douleur lombaire aigue;1796417510;1796419610;2100311;Zied Mbarki;51;1;Crise hypertensive moderee;1796422620;1796426699;4074
+304;Chaima Ben Amor;42;1;Douleur abdominale aigue;1796422790;1796426698;3902
+163;Rami Bouslama;70;1;Etat de mal epileptique;1796422960;1796426697;3706
+156;Mouna Tlili;59;1;Infarctus du myocarde suspecte;1796423130;1796426662;3527
+149;Bilel Jlassi;33;1;Traumatisme cranien grave;1796423300;1796426660;3356
+642;Leila Ayari;81;1;Arret cardio-respiratoire recupere;1796423470;1796426659;3186
+135;Anis Bouzid;47;1;Choc anaphylactique;1796423640;1796426654;3009
+129;Salma Hamdi;68;1;Hemorragie digestive haute;1796423810;1796426653;2838
+821;Walid Khelifi;54;1;Detresse respiratoire severe;1796423980;1796426651;2668
+114;Meriem Dridi;38;1;Oedeme aigu du poumon;1796424150;1796426644;2485
+8;Tarek Oueslati;75;1;Suspicion accident vasculaire cerebral;1796424320;1796426642;2314
+102;Samia Ben Ali;62;1;Douleur thoracique avec irradiation;1796424500;1796426639;2133

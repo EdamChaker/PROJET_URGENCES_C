@@ -115,8 +115,7 @@ int main(void) {
                 break;
 
             case 5:
-                afficher_tableau_de_bord(files, tab_SALLE, liste_patients,
-                                         pile_historique, total_escalades);
+                afficher_tableau_de_bord(files, tab_SALLE, liste_patients,total_escalades);
                 break;
 
             case 6:

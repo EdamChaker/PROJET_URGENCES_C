@@ -70,7 +70,7 @@ void terminer_soin(SALLE tab_SALLE[], Pile *historique, Liste liste, Arbre racin
     afficher_SALLE(tab_SALLE);
     separateur();
 
-    printf("  %sNumero de la salle a liberer (1 a %d) : %s",C_GRAS,C_RESET, NB_SALLES);
+    printf("  %sNumero de la salle a liberer (1 a %d) : %s", C_GRAS, NB_SALLES, C_RESET);
     if (scanf("%d", &num) != 1) {
         num = 0;
     }

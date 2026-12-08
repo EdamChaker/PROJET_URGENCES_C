@@ -45,8 +45,7 @@ void analyser_liste(Liste liste, int *total, int *sortis,
     }
 }
 
-void afficher_tableau_de_bord(File files[], SALLE tab_salle[], Liste liste,
-                              Pile historique, int total_escalades) {
+void afficher_tableau_de_bord(File files[], SALLE tab_salle[], Liste liste,int total_escalades) {
     int nb_total, nb_sortis, nb_grav[3];
     long somme_age, somme_tat;
     int nb_attente = 0;
